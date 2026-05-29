@@ -1,0 +1,837 @@
+[WARNING] - bot - Telegram says: [400 ACCESS_TOKEN_INVALID] - The bot access token is invalid. (caused by "auth.ImportBotAuthorization")
+[INFO] - bot - Bot Berhenti. Gabung Group https://t.me/SharingUserbot untuk Bantuan
+[WARNING] - bot - Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - Bot tidak dapat Mengambil link invite dari FORCE_SUB_CHANNEL!
+[WARNING] - bot - Pastikan @vobcobbot adalah admin di Channel Tersebut, Chat ID F-Subs Channel Saat Ini: -1003764746675
+[INFO] - bot - Bot Berhenti. Gabung Group https://t.me/SharingUserbot untuk Bantuan
+[WARNING] - bot - Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - Bot tidak dapat Mengambil link invite dari FORCE_SUB_CHANNEL!
+[WARNING] - bot - Pastikan @vobcobbot adalah admin di Channel Tersebut, Chat ID F-Subs Channel Saat Ini: -1003764746675
+[INFO] - bot - Bot Berhenti. Gabung Group https://t.me/SharingUserbot untuk Bantuan
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_CHANNEL dinonaktifkan. Tambahkan @vobcobbot sebagai admin di channel, atau isi FORCE_SUB_CHANNEL_LINK di config.env (link invite t.me/...).
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_GROUP dinonaktifkan. Tambahkan @vobcobbot sebagai admin di grup, atau isi FORCE_SUB_GROUP_LINK di config.env (link invite t.me/...).
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_CHANNEL dinonaktifkan. Tambahkan @vobcobbot sebagai admin di channel, atau isi FORCE_SUB_CHANNEL_LINK di config.env (link invite t.me/...).
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_GROUP dinonaktifkan. Tambahkan @vobcobbot sebagai admin di grup, atau isi FORCE_SUB_GROUP_LINK di config.env (link invite t.me/...).
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[ERROR] - pyrogram.dispatcher - Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 67, in resolve_peer
+    return await self.storage.get_peer_by_id(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\storage\sqlite_storage.py", line 363, in get_peer_by_id
+    raise KeyError(f"ID not found: {peer_id}")
+KeyError: 'ID not found: -1003396483966'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 425, in handler_worker
+    if await handler.check(self.client, parsed_update):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyromod\listen\message_handler.py", line 63, in check
+    handler_does_match = await self.filters(client, message)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 75, in __call__
+    x = await self.base(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 75, in __call__
+    x = await self.base(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 88, in __call__
+    y = await self.other(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\helper_func.py", line 56, in is_subscribed
+    member = await client.get_chat_member(chat_id=FORCE_SUB_GROUP, user_id=user_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\chats\get_chat_member.py", line 55, in get_chat_member
+    chat = await self.resolve_peer(chat_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 91, in resolve_peer
+    await self.invoke(
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 107, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 551, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 514, in send
+    RPCError.raise_it(result, type(data))
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+pyrogram.errors.exceptions.bad_request_400.ChannelInvalid: Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - pyrogram.types.messages_and_media.message - `quote` parameter is deprecated and will be removed in future updates.
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[ERROR] - pyrogram.dispatcher - Unexpected exception raised in MessageHandler:
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 446, in handler_worker
+    await self.client.loop.run_in_executor(
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\sync.py", line 74, in async_to_sync_wrap
+    return asyncio.run_coroutine_threadsafe(coroutine, main_loop).result()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyromod\listen\message_handler.py", line 98, in resolve_future_or_callback
+    await self.original_callback(client, message, *args)
+  File "C:\Users\maxyc\Desktop\sharingfile\plugins\start.py", line 156, in not_joined
+    await message.reply(
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\types\messages_and_media\message.py", line 4583, in reply
+    return await self._client.send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\messages\send_message.py", line 323, in send_message
+    r = await self.invoke(rpc, business_connection_id=business_connection_id)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 107, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 551, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 473, in send
+    message = await self.msg_factory.create(data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\internals\msg_factory.py", line 65, in create
+    return Message(body, msg_id, seq_no, len(body))
+                                         ^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\tl_object.py", line 81, in __len__
+    return len(self.write())
+               ^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\functions\messages\send_message.py", line 210, in write
+    b.write(self.reply_markup.write())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\types\reply_inline_markup.py", line 72, in write
+    b.write(Vector(self.rows))
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in __new__
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in <listcomp>
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+                                   ^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\types\keyboard_button_row.py", line 72, in write
+    b.write(Vector(self.buttons))
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in __new__
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in <listcomp>
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+                                   ^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'write'
+[ERROR] - pyrogram.dispatcher - Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 67, in resolve_peer
+    return await self.storage.get_peer_by_id(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\storage\sqlite_storage.py", line 363, in get_peer_by_id
+    raise KeyError(f"ID not found: {peer_id}")
+KeyError: 'ID not found: -1003396483966'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 425, in handler_worker
+    if await handler.check(self.client, parsed_update):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyromod\listen\message_handler.py", line 63, in check
+    handler_does_match = await self.filters(client, message)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 75, in __call__
+    x = await self.base(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 75, in __call__
+    x = await self.base(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 88, in __call__
+    y = await self.other(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\helper_func.py", line 56, in is_subscribed
+    member = await client.get_chat_member(chat_id=FORCE_SUB_GROUP, user_id=user_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\chats\get_chat_member.py", line 55, in get_chat_member
+    chat = await self.resolve_peer(chat_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 91, in resolve_peer
+    await self.invoke(
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 107, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 551, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 514, in send
+    RPCError.raise_it(result, type(data))
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+pyrogram.errors.exceptions.bad_request_400.ChannelInvalid: Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - pyrogram.types.messages_and_media.message - `quote` parameter is deprecated and will be removed in future updates.
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[ERROR] - pyrogram.dispatcher - Unexpected exception raised in MessageHandler:
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 446, in handler_worker
+    await self.client.loop.run_in_executor(
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\sync.py", line 74, in async_to_sync_wrap
+    return asyncio.run_coroutine_threadsafe(coroutine, main_loop).result()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyromod\listen\message_handler.py", line 98, in resolve_future_or_callback
+    await self.original_callback(client, message, *args)
+  File "C:\Users\maxyc\Desktop\sharingfile\plugins\start.py", line 156, in not_joined
+    await message.reply(
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\types\messages_and_media\message.py", line 4583, in reply
+    return await self._client.send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\messages\send_message.py", line 323, in send_message
+    r = await self.invoke(rpc, business_connection_id=business_connection_id)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 107, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 551, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 473, in send
+    message = await self.msg_factory.create(data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\internals\msg_factory.py", line 65, in create
+    return Message(body, msg_id, seq_no, len(body))
+                                         ^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\tl_object.py", line 81, in __len__
+    return len(self.write())
+               ^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\functions\messages\send_message.py", line 210, in write
+    b.write(self.reply_markup.write())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\types\reply_inline_markup.py", line 72, in write
+    b.write(Vector(self.rows))
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in __new__
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in <listcomp>
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+                                   ^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\types\keyboard_button_row.py", line 72, in write
+    b.write(Vector(self.buttons))
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in __new__
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in <listcomp>
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+                                   ^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'write'
+[ERROR] - pyrogram.dispatcher - Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 67, in resolve_peer
+    return await self.storage.get_peer_by_id(peer_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\storage\sqlite_storage.py", line 363, in get_peer_by_id
+    raise KeyError(f"ID not found: {peer_id}")
+KeyError: 'ID not found: -1003396483966'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 425, in handler_worker
+    if await handler.check(self.client, parsed_update):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyromod\listen\message_handler.py", line 63, in check
+    handler_does_match = await self.filters(client, message)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 75, in __call__
+    x = await self.base(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 75, in __call__
+    x = await self.base(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\filters.py", line 88, in __call__
+    y = await self.other(client, update)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\helper_func.py", line 56, in is_subscribed
+    member = await client.get_chat_member(chat_id=FORCE_SUB_GROUP, user_id=user_id)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\chats\get_chat_member.py", line 55, in get_chat_member
+    chat = await self.resolve_peer(chat_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\resolve_peer.py", line 91, in resolve_peer
+    await self.invoke(
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 107, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 551, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 514, in send
+    RPCError.raise_it(result, type(data))
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+pyrogram.errors.exceptions.bad_request_400.ChannelInvalid: Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - pyrogram.types.messages_and_media.message - `quote` parameter is deprecated and will be removed in future updates.
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[ERROR] - pyrogram.dispatcher - Unexpected exception raised in MessageHandler:
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 446, in handler_worker
+    await self.client.loop.run_in_executor(
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\sync.py", line 74, in async_to_sync_wrap
+    return asyncio.run_coroutine_threadsafe(coroutine, main_loop).result()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyromod\listen\message_handler.py", line 98, in resolve_future_or_callback
+    await self.original_callback(client, message, *args)
+  File "C:\Users\maxyc\Desktop\sharingfile\plugins\start.py", line 156, in not_joined
+    await message.reply(
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\types\messages_and_media\message.py", line 4583, in reply
+    return await self._client.send_message(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\messages\send_message.py", line 323, in send_message
+    r = await self.invoke(rpc, business_connection_id=business_connection_id)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 107, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 551, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\session.py", line 473, in send
+    message = await self.msg_factory.create(data)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\session\internals\msg_factory.py", line 65, in create
+    return Message(body, msg_id, seq_no, len(body))
+                                         ^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\tl_object.py", line 81, in __len__
+    return len(self.write())
+               ^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\functions\messages\send_message.py", line 210, in write
+    b.write(self.reply_markup.write())
+            ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\types\reply_inline_markup.py", line 72, in write
+    b.write(Vector(self.rows))
+            ^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in __new__
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in <listcomp>
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+                                   ^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\types\keyboard_button_row.py", line 72, in write
+    b.write(Vector(self.buttons))
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in __new__
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\raw\core\primitives\vector.py", line 65, in <listcomp>
+    + [cast(bytes, t(i)) if t else i.write() for i in value]
+                                   ^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'write'
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_CHANNEL dinonaktifkan. Tambahkan @vobcobbot sebagai admin di channel, atau isi FORCE_SUB_CHANNEL_LINK di config.env (link invite t.me/...).
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_GROUP dinonaktifkan. Tambahkan @vobcobbot sebagai admin di grup, atau isi FORCE_SUB_GROUP_LINK di config.env (link invite t.me/...).
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[WARNING] - pyrogram.types.messages_and_media.message - `quote` parameter is deprecated and will be removed in future updates.
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_CHANNEL dinonaktifkan. Tambahkan @vobcobbot sebagai admin di channel, atau isi FORCE_SUB_CHANNEL_LINK di config.env (link invite t.me/...).
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_GROUP dinonaktifkan. Tambahkan @vobcobbot sebagai admin di grup, atau isi FORCE_SUB_GROUP_LINK di config.env (link invite t.me/...).
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_CHANNEL dinonaktifkan. Tambahkan @vobcobbot sebagai admin di channel, atau isi FORCE_SUB_CHANNEL_LINK di config.env (link invite t.me/...).
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - FORCE_SUB_GROUP dinonaktifkan. Tambahkan @vobcobbot sebagai admin di grup, atau isi FORCE_SUB_GROUP_LINK di config.env (link invite t.me/...).
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.PHOTO
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.WEB_PAGE
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - Empty messages cannot be copied.
+[WARNING] - pyrogram.types.messages_and_media.message - Empty messages cannot be copied.
+[WARNING] - pyrogram.types.messages_and_media.message - Empty messages cannot be copied.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - Empty messages cannot be copied.
+[WARNING] - pyrogram.types.messages_and_media.message - Empty messages cannot be copied.
+[WARNING] - pyrogram.types.messages_and_media.message - Empty messages cannot be copied.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=text
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.PHOTO
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `quote` parameter is deprecated and will be removed in future updates.
+[WARNING] - pyrogram.session.session - [1] Retrying "messages.EditMessage" due to: Request timed out
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=text
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[WARNING] - pyrogram.methods.messages.send_message - `reply_to_message_id` is deprecated and will be removed in future updates. Use `reply_parameters` instead.
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[INFO] - helper_func - Kirim file | payload=getb-568-569 | jumlah_id=2
+[INFO] - helper_func - Batch selesai | terkirim=0 | media=0
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_message_id` property is deprecated and will be removed in future updates. Use `message.forward_origin.message_id` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_message_id` property is deprecated and will be removed in future updates. Use `message.forward_origin.message_id` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_message_id` property is deprecated and will be removed in future updates. Use `message.forward_origin.message_id` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_message_id` property is deprecated and will be removed in future updates. Use `message.forward_origin.message_id` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_message_id` property is deprecated and will be removed in future updates. Use `message.forward_origin.message_id` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_message_id` property is deprecated and will be removed in future updates. Use `message.forward_origin.message_id` instead.
+[WARNING] - pyrogram.types.messages_and_media.message - `message.forward_from_chat` property is deprecated and will be removed in future updates. Use `message.forward_origin.chat.sender_chat` instead.
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[WARNING] - pyrogram.methods.messages.get_chat_history - `offset_id` is deprecated and will be removed in future updates. Use `min_id` or `max_id` instead.
+[WARNING] - helper_func - fetch_messages_in_range gagal: Telegram says: [400 BOT_METHOD_INVALID] - The specified method cannot be used by bots. (caused by "messages.GetHistory")
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.PHOTO
+[INFO] - helper_func - Kirim file | payload=get-577284879360700 | rentang=1
+[ERROR] - pyrogram.connection.transport.tcp.tcp - Connection failed: OSError [WinError 1232] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+[WARNING] - pyrogram.connection.connection - Unable to connect due to network issues: [WinError 1232] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[WARNING] - pyrogram.types.messages_and_media.message - Empty messages cannot be copied.
+[WARNING] - pyrogram.types.messages_and_media.message - Empty messages cannot be copied.
+[INFO] - bot - Bot stopped.
+[WARNING] - bot - cannot import name 'encode' from 'helper_func' (C:\Users\maxyc\Desktop\sharingfile\helper_func.py)
+[INFO] - bot - Bot berhenti. Cek TG_BOT_TOKEN di config.env
+[WARNING] - bot - cannot import name 'encode' from 'helper_func' (C:\Users\maxyc\Desktop\sharingfile\helper_func.py)
+[INFO] - bot - Bot berhenti. Cek TG_BOT_TOKEN di config.env
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | bantuan: https://t.me/SharingUserbot
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.PHOTO
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.PHOTO
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.WEB_PAGE
+[INFO] - helper_func - Kirim file | payload=get-588328590096296 | rentang=1
+[INFO] - helper_func - Kirim file | payload=get-588328590096296 | rentang=1
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.VIDEO
+[INFO] - helper_func - Kirim file | payload=get-591340511206004 | rentang=1
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=text
+[WARNING] - pyrogram.methods.messages.edit_message_text - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - bot - Bot stopped.
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif � bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=text
+[INFO] - helper_func - Kirim file | payload=get-597364353425420 | rentang=1
+[INFO] - helper_func - Kirim file | payload=get-555197457889508 | rentang=1
+[INFO] - bot - Bot stopped.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif � bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - helper_func - Media dicabut | user=6834154038 | pesan=1
+[INFO] - plugins.revoke_media - Revoke poll | user=6834154038 | pesan=1
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif � bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif � bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - bot - Bot stopped.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=False
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.PHOTO
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=True
+[INFO] - helper_func - Kirim file | payload=get-604392169348072 | rentang=1
+[ERROR] - pyrogram.dispatcher - Unexpected exception raised in ChatMemberUpdatedHandler:
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 444, in handler_worker
+    await handler.callback(self.client, *args)
+  File "C:\Users\maxyc\Desktop\sharingfile\plugins\revoke_media.py", line 82, in on_fsub_member_left
+    user_id = update.new_chat_member.user.id
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'user'
+[ERROR] - pyrogram.dispatcher - Unexpected exception raised in ChatMemberUpdatedHandler:
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 444, in handler_worker
+    await handler.callback(self.client, *args)
+  File "C:\Users\maxyc\Desktop\sharingfile\plugins\revoke_media.py", line 82, in on_fsub_member_left
+    user_id = update.new_chat_member.user.id
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'user'
+[INFO] - helper_func - Media dicabut | user=6834154038 | pesan=1
+[INFO] - plugins.revoke_media - Revoke poll | user=6834154038 | pesan=1
+[INFO] - bot - Bot stopped.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=False
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - bot - Bot stopped.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=False
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=True
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=text
+[INFO] - bot - Bot stopped.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=testbot | username=@vobcobbot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_CHANNEL dinonaktifkan. Tambahkan @gayindonesiaaabot sebagai admin di channel, atau isi FORCE_SUB_CHANNEL_LINK di config.env (link invite t.me/...).
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_GROUP dinonaktifkan. Tambahkan @gayindonesiaaabot sebagai admin di grup, atau isi FORCE_SUB_GROUP_LINK di config.env (link invite t.me/...).
+[WARNING] - bot - Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - Pastikan @gayindonesiaaabot adalah admin di channel database. CHANNEL_ID=-1003973703236
+[INFO] - bot - Bot berhenti.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_CHANNEL dinonaktifkan. Tambahkan @gayindonesiaaabot sebagai admin di channel, atau isi FORCE_SUB_CHANNEL_LINK di config.env (link invite t.me/...).
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_GROUP dinonaktifkan. Tambahkan @gayindonesiaaabot sebagai admin di grup, atau isi FORCE_SUB_GROUP_LINK di config.env (link invite t.me/...).
+[WARNING] - bot - Telegram says: [400 CHANNEL_INVALID] - The provided channel is invalid. (caused by "channels.GetChannels")
+[WARNING] - bot - Pastikan @gayindonesiaaabot adalah admin di channel database. CHANNEL_ID=-1003973703236
+[INFO] - bot - Bot berhenti.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_CHANNEL dinonaktifkan. Tambahkan @gayindonesiaaabot sebagai admin di channel, atau isi FORCE_SUB_CHANNEL_LINK di config.env (link invite t.me/...).
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_GROUP dinonaktifkan. Tambahkan @gayindonesiaaabot sebagai admin di grup, atau isi FORCE_SUB_GROUP_LINK di config.env (link invite t.me/...).
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=True | has_link=False
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.PHOTO
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=True | has_link=True
+[INFO] - helper_func - Kirim file | payload=get-613427932677196 | rentang=1
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_CHANNEL: pakai link cadangan https://t.me/c/3764746675 — tambahkan @gayindonesiaaabot sebagai admin di channel atau isi FORCE_SUB_CHANNEL_LINK di config.env.
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_GROUP: pakai link cadangan https://t.me/c/3396483966 — tambahkan @gayindonesiaaabot sebagai admin di grup atau isi FORCE_SUB_GROUP_LINK di config.env.
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=True
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[WARNING] - bot - FORCE_SUB_CHANNEL gagal (chat_id=-1003764746675): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_CHANNEL: pakai link cadangan https://t.me/c/3764746675 — tambahkan @gayindonesiaaabot sebagai admin di channel atau isi FORCE_SUB_CHANNEL_LINK di config.env.
+[WARNING] - bot - FORCE_SUB_GROUP gagal (chat_id=-1003396483966): Telegram says: [403 CHAT_ADMIN_REQUIRED] - You must be an admin in this chat to do this. (caused by "messages.ExportChatInvite")
+[WARNING] - bot - FORCE_SUB_GROUP: pakai link cadangan https://t.me/c/3396483966 — tambahkan @gayindonesiaaabot sebagai admin di grup atau isi FORCE_SUB_GROUP_LINK di config.env.
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[ERROR] - bot - FORCE_SUB_CHANNEL (id=-1003764746675): tidak ada link invite. Di Telegram → Admin bot @gayindonesiaaabot → aktifkan izin «Undang pengguna via tautan», ATAU isi FORCE_SUB_CHANNEL_LINK di config.env.
+[ERROR] - bot - FORCE_SUB_GROUP (id=-1003396483966): tidak ada link invite. Di Telegram → Admin bot @gayindonesiaaabot → aktifkan izin «Undang pengguna via tautan», ATAU isi FORCE_SUB_GROUP_LINK di config.env.
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[ERROR] - bot - FORCE_SUB_CHANNEL (id=-1003764746675): tidak ada link invite. Di Telegram → Admin bot @gayindonesiaaabot → aktifkan izin «Undang pengguna via tautan», ATAU isi FORCE_SUB_CHANNEL_LINK di config.env.
+[ERROR] - bot - FORCE_SUB_GROUP (id=-1003396483966): tidak ada link invite. Di Telegram → Admin bot @gayindonesiaaabot → aktifkan izin «Undang pengguna via tautan», ATAU isi FORCE_SUB_GROUP_LINK di config.env.
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=False
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=True
+[INFO] - bot - Bot stopped.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[WARNING] - bot - FORCE_SUB_CHANNEL (id=-1003764746675): belum ada link invite — tombol join pakai callback. Admin bot @gayindonesiaaabot: centang «Undang pengguna via tautan», atau /setfsub ch|gr https://t.me/+...
+[WARNING] - bot - FORCE_SUB_GROUP (id=-1003396483966): belum ada link invite — tombol join pakai callback. Admin bot @gayindonesiaaabot: centang «Undang pengguna via tautan», atau /setfsub ch|gr https://t.me/+...
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[WARNING] - bot - FORCE_SUB_CHANNEL (id=-1003764746675): belum ada link invite — tombol join pakai callback. Admin bot @gayindonesiaaabot: centang «Undang pengguna via tautan», atau /setfsub ch|gr https://t.me/+...
+[WARNING] - bot - FORCE_SUB_GROUP (id=-1003396483966): belum ada link invite — tombol join pakai callback. Admin bot @gayindonesiaaabot: centang «Undang pengguna via tautan», atau /setfsub ch|gr https://t.me/+...
+[WARNING] - bot - FORCE_SUB_CHANNEL (id=-1003764746675): belum ada link invite — tombol join pakai callback. Admin bot @gayindonesiaaabot: centang «Undang pengguna via tautan», atau /setfsub ch|gr https://t.me/+...
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[INFO] - bot - FORCE_SUB_CHANNEL: invite dari get_chat
+[INFO] - bot - FORCE_SUB_GROUP: invite dari get_chat
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=True
+[INFO] - helper_func - Kirim file | payload=get-613427932677196 | rentang=1
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=True | has_link=True
+[INFO] - helper_func - Kirim file | payload=get-613427932677196 | rentang=1
+[ERROR] - pyrogram.dispatcher - Unexpected exception raised in ChatMemberUpdatedHandler:
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 444, in handler_worker
+    await handler.callback(self.client, *args)
+  File "C:\Users\maxyc\Desktop\sharingfile\plugins\revoke_media.py", line 82, in on_fsub_member_left
+    user_id = update.new_chat_member.user.id
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'user'
+[ERROR] - pyrogram.dispatcher - Unexpected exception raised in ChatMemberUpdatedHandler:
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 444, in handler_worker
+    await handler.callback(self.client, *args)
+  File "C:\Users\maxyc\Desktop\sharingfile\plugins\revoke_media.py", line 82, in on_fsub_member_left
+    user_id = update.new_chat_member.user.id
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'user'
+[ERROR] - pyrogram.dispatcher - Unexpected exception raised in ChatMemberUpdatedHandler:
+Traceback (most recent call last):
+  File "C:\Users\maxyc\Desktop\sharingfile\.venv\Lib\site-packages\pyrogram\dispatcher.py", line 444, in handler_worker
+    await handler.callback(self.client, *args)
+  File "C:\Users\maxyc\Desktop\sharingfile\plugins\revoke_media.py", line 82, in on_fsub_member_left
+    user_id = update.new_chat_member.user.id
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'user'
+[INFO] - helper_func - Media dicabut | user=6834154038 | pesan=2
+[INFO] - plugins.revoke_media - Revoke poll | user=6834154038 | pesan=2
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=text
+[INFO] - bot - Bot stopped.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL: link manual config.env
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP: link manual config.env
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=False
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=False
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=text
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.VIDEO
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.VIDEO
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=True
+[INFO] - helper_func - Kirim file | payload=get-623467669709556 | rentang=1
+[INFO] - bot - Bot stopped.
+[INFO] - plugins.revoke_media - Revoke media aktif | poll=60s | chats=[-1003764746675, -1003396483966]
+[INFO] - bot - TG_BOT_TOKEN OK | name=ɢᴀʏ ɪɴᴅᴏɴᴇsɪᴀ ➕ | username=@gayindonesiaaabot
+[INFO] - bot - Owner terdaftar sebagai admin | @rynzadyn2 | id=1922963788
+[INFO] - bot - FORCE_SUB_CHANNEL: link manual config.env
+[INFO] - bot - FORCE_SUB_CHANNEL OK | chat_id=-1003764746675
+[INFO] - bot - FORCE_SUB_GROUP: link manual config.env
+[INFO] - bot - FORCE_SUB_GROUP OK | chat_id=-1003396483966
+[INFO] - bot - CHANNEL_ID database OK | title=Database | chat_id=-1003973703236
+[INFO] - ui_text - Profil bot Telegram di-update (deskripsi intro)
+[INFO] - bot - UI teks aktif | profil bot + /start pakai ui_text.py
+[INFO] - bot - REVOKE_MEDIA_ON_LEAVE aktif — bot harus admin di channel/grup force-sub agar deteksi keluar member jalan.
+[INFO] - bot - BOT AKTIF | owner=@rynzadyn2 | development: https://t.me/rynzadyn2
+[INFO] - plugins.channel_post - Buat link | admin=1922963788 | media=MessageMediaType.VIDEO
+[INFO] - plugins.start - START handler | user=1922963788 | subscribed=True | has_link=True
+[INFO] - helper_func - Kirim file | payload=get-631499459335444 | rentang=1
+[INFO] - plugins.start - START handler | user=6834154038 | subscribed=False | has_link=True
+[INFO] - helper_func - Kirim file | payload=get-631499459335444 | rentang=1
+[WARNING] - pyrogram.methods.messages.send_message - `disable_web_page_preview` is deprecated and will be removed in future updates. Use `link_preview_options` instead.
+[ERROR] - pyrogram.connection.transport.tcp.tcp - Connection failed: OSError [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+[WARNING] - pyrogram.connection.connection - Unable to connect due to network issues: [WinError 1231] The network location cannot be reached. For information about network troubleshooting, see Windows Help
+[INFO] - bot - Bot stopped.
